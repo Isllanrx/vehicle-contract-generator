@@ -1,5 +1,7 @@
 # Vehicle Contract Generator
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
+
 Desktop application for automated generation of vehicle purchase and sale agreements in PDF format, built with a modular architecture and focused on document automation, validation workflows and maintainable business logic.
 
 The platform streamlines administrative contract generation through structured form validation, automated formatting and secure PDF generation.
@@ -206,7 +208,7 @@ Potential roadmap enhancements:
 
 # License
 
-This project is licensed under the MIT License.
+This project is licensed under the [MITNC-1.0 License](LICENSE).
 
 See the [LICENSE](LICENSE) file for more details.
 
