@@ -3,6 +3,8 @@ name = "contrato-veicular"
 version = "1.0.0"
 description = "Aplicativo de geração automatizada de contratos de veículos em PDF"
 readme = "readme.md"
+license = "LicenseRef-MITNC-1.0"
+license-files = ["LICENSE"]
 requires-python = ">=3.8"
 authors = [
     {name = "Isllan Toso"}
